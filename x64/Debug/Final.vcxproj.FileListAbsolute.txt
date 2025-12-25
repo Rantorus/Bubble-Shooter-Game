@@ -1,0 +1,5 @@
+C:\Users\namye\OneDrive\Belgeler\Raylib\BUBBLE SHOOTER\Final\x64\Debug\Final.vcxproj.CopyComplete
+C:\Users\namye\OneDrive\Belgeler\Raylib\BUBBLE SHOOTER\Final\x64\Debug\Final.exe
+C:\Users\namye\OneDrive\Belgeler\Raylib\BUBBLE SHOOTER\Final\x64\Debug\raylib.dll
+C:\Users\namye\Downloads\32_bubbleshooter_koddosyaları\x64\Debug\Final.exe
+C:\Users\namye\OneDrive\Belgeler\Raylib\BUBBLE SHOOTER\32_bubbleshooter_koddosyaları\x64\Debug\Final.exe
